@@ -1,0 +1,28 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "pnpm install --frozen-lockfile",
+  "buildCommand": "pnpm build:vercel",
+  "functions": {
+    "api/search-iad.ts": { "regions": ["iad1"], "maxDuration": 20 },
+    "api/search-sfo.ts": { "regions": ["sfo1"], "maxDuration": 20 },
+    "api/search-cle.ts": { "regions": ["cle1"], "maxDuration": 20 },
+    "api/search-fra.ts": { "regions": ["fra1"], "maxDuration": 20 },
+    "api/search-lhr.ts": { "regions": ["lhr1"], "maxDuration": 20 },
+    "api/search-sin.ts": { "regions": ["sin1"], "maxDuration": 20 },
+    "api/search.ts": { "maxDuration": 20 }
+  },
+  "rewrites": [
+    { "source": "/", "destination": "/api/health" }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "X-Robots-Tag", "value": "noindex, nofollow" },
+        { "key": "Cache-Control", "value": "no-store" }
+      ]
+    }
+  ]
+}

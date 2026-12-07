@@ -1,0 +1,24 @@
+{
+  "name": "quotebank",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@10.34.7",
+  "scripts": {
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm -r test",
+    "check:invariants": "node scripts/check-invariants.mjs",
+    "check:invariants:selftest": "node scripts/check-invariants.mjs --self-test",
+    "replay": "pnpm --filter @quotebank/core replay",
+    "dev:relay": "pnpm --filter @quotebank/search-relay dev",
+    "build": "pnpm -r build"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3",
+    "vitest": "^3.1.3"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild"
+    ]
+  }
+}

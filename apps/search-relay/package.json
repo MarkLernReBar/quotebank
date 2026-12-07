@@ -1,0 +1,24 @@
+{
+  "name": "@quotebank/search-relay",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx src/local-server.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "build:vercel": "esbuild src/handler.ts --bundle --platform=node --format=esm --target=node22 --outfile=api/_handler.mjs && mkdir -p public && printf 'User-agent: *\\nDisallow: /\\n' > public/robots.txt",
+    "build": "pnpm build:vercel && tsc --noEmit"
+  },
+  "dependencies": {
+    "@quotebank/core": "workspace:*",
+    "zod": "^3.24.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.3",
+    "esbuild": "^0.28.2",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3",
+    "vitest": "^3.1.3"
+  }
+}

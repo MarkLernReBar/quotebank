@@ -1,0 +1,13 @@
+node_modules/
+dist/
+build/
+.wrangler/
+.vercel/
+.env
+.env.local
+.dev.vars
+.DS_Store
+coverage/
+*.tsbuildinfo
+apps/search-relay/api/_handler.mjs
+apps/search-relay/public/

@@ -1,0 +1,28 @@
+# Fly.io multi-region search relay template (deploy across iad, ord, sjc, ams, lhr, sin)
+app = "quotebank-search-relay"
+primary_region = "iad"
+
+[build]
+  dockerfile = "Dockerfile.fly"
+
+[env]
+  HOST = "0.0.0.0"
+  PORT = "8788"
+  QUOTEBANK_RELAY_PROVIDER = "fly"
+
+[http_service]
+  internal_port = 8788
+  force_https = true
+  auto_stop_machines = "suspend"
+  auto_start_machines = true
+  min_machines_running = 0
+
+  [[http_service.checks]]
+    interval = "30s"
+    timeout = "5s"
+    method = "GET"
+    path = "/api/health"
+
+[[vm]]
+  size = "shared-cpu-1x"
+  memory = "256mb"

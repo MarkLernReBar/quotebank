@@ -1,0 +1,30 @@
+{
+  "name": "@quotebank/core",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./contracts": "./src/contracts/index.ts",
+    "./search": "./src/search/index.ts",
+    "./acquire": "./src/acquire/index.ts",
+    "./verify": "./src/verify/index.ts",
+    "./replay": "./src/replay/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "replay": "tsx src/replay/cli.ts",
+    "build": "tsc --noEmit"
+  },
+  "dependencies": {
+    "node-html-parser": "^7.0.1",
+    "zod": "^3.24.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.3",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3",
+    "vitest": "^3.1.3"
+  }
+}

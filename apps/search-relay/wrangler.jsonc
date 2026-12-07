@@ -1,0 +1,23 @@
+{
+  "name": "quotebank-search-relay",
+  "main": "src/cf-worker.ts",
+  "compatibility_date": "2026-12-04",
+  "compatibility_flags": ["nodejs_compat"],
+  "observability": {
+    "enabled": true,
+    "logs": {
+      "enabled": true,
+      "head_sampling_rate": 1
+    },
+    "traces": {
+      "enabled": true,
+      "head_sampling_rate": 0.1
+    }
+  },
+  "vars": {
+    "QUOTEBANK_RELAY_REGION": "cf-edge"
+  }
+  // Configure secrets via `wrangler secret put`:
+  //   QUOTEBANK_SEARCH_RELAY_SECRET
+  //   QUOTEBANK_SEARCH_RELAY_SECRET_NEXT (optional, zero-downtime key rotation)
+}
