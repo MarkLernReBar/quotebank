@@ -151,12 +151,19 @@ Configure relay secrets using `QUOTEBANK_SEARCH_RELAY_SECRET` and optional `QUOT
 <!-- PORTFOLIO_STACK_START -->
 ## Part of the Proof-Carrying Agents stack
 
-`quotebank` is one component in a set of standalone open-source libraries by [Mark Lerner](https://github.com/MarkLernReBar) for agents that prove every claim against observed bytes:
+This repository belongs to **Layer 1. Honest perception and grounded decisions** in Mark Lerner's open-source [Proof-Carrying Agents portfolio](https://github.com/MarkLernReBar). Every repository replaces prompt guesswork with a mechanical check you can verify offline.
 
-- [`evidence-web`](https://github.com/MarkLernReBar/evidence-web) provides Python SSRF DNS-pinned fetching, HTTP 200 CAPTCHA transport guards, CDP AXTree observation, and verbatim passage selection.
-- [`decision-spec`](https://github.com/MarkLernReBar/decision-spec) compiles declarative decision specs into proof-bound extraction, abstention routing, and conformal calibration.
-- [`mcp-grant-proxy`](https://github.com/MarkLernReBar/mcp-grant-proxy) enforces zero-secret stdio MCP access with single-use HMAC-SHA256 grants and redacted Run Capsules.
-- [`MarkLernReBar`](https://github.com/MarkLernReBar) lists the full portfolio and architecture notes.
+| Repository | Mechanical guarantee |
+| --- | --- |
+| [decision-spec](https://github.com/MarkLernReBar/decision-spec) | YAML decision compiler with selection over generation and conformal calibration |
+| [evidence-web](https://github.com/MarkLernReBar/evidence-web) | SSRF DNS-pinned web fetch, HTTP 200 CAPTCHA guards, and CDP render checks |
+| **quotebank** (this repo) | Zero-AWS TypeScript HMAC search relays, R2 Page Bank, DO pacer, and 0ms quote verification |
+| [fact-truth-spine](https://github.com/MarkLernReBar/fact-truth-spine) | Prompt-injection HTML sanitizer, exact-offset UUIDv5 fact spine, and provider certification |
+| [mail-oracle](https://github.com/MarkLernReBar/mail-oracle) | Pure-Python RFC 1035 DNS topology, 4-tier email lattice, and zero-false-verified QA |
+| [measured-osint-skills](https://github.com/MarkLernReBar/measured-osint-skills) | Holdout-measured OSINT agent skills with explicit refusal contracts |
+| [mobile-intel-waterfall](https://github.com/MarkLernReBar/mobile-intel-waterfall) | 4-tier early-stop mobile discovery waterfall with cached Twilio Lookup validation |
+
+Explore all 6 layers and the complete architecture map on the [MarkLernReBar profile](https://github.com/MarkLernReBar).
 <!-- PORTFOLIO_STACK_END -->
 
 ## License
